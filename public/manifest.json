@@ -1,0 +1,24 @@
+{
+  "name": "Ko Ko Bear's Cozy Room",
+  "short_name": "Ko Ko Bear",
+  "description": "A cozy pastel virtual teddy bear companion and Bear-Uno game for Honey.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FFF8F0",
+  "icons": [
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
